@@ -30,8 +30,12 @@ SoftwareSerial softSerial(/*rx =*/3, /*tx =*/2);
 #define FPSerial Serial1
 #endif
 
+#define encoderCLK = 4;
+#define encoderDT = 5;
 DFRobotDFPlayerMini myDFPlayer;
-int prevVolume = 0;
+int volumeLevel = 0;
+int lastCLKState = HIGH;
+
 void printDetail(uint8_t type, int value);
 
 void setup()
@@ -57,29 +61,26 @@ void setup()
     }
   }
   Serial.println(F("DFPlayer Mini online."));
-
-  // myDFPlayer.outputSetting(true, 0);
-  // myDFPlayer.volume(10);  //Set volume value. From 0 to 30
-  // myDFPlayer.EQ(3);
+  myDFPlayer.volume(volumeLevel);  //Set volume value. From 0 to 30
   myDFPlayer.play(1);  //Play the first mp3
-  // myDFPlayer.setTimeOut(5000);
-}
+  }
 
 void loop()
 {
-  // static unsigned long timer = millis();
-
-  // if (millis() - timer > 3000) {
-  //   timer = millis();
-  //   myDFPlayer.next();  //Play next mp3 every 3 second.
-  // }
-  int volume = analogRead(A7);
-  if(abs(volume - prevVolume) > 5){
-    prevVolume = volume;
-    int convVolume = map(volume, 0, 1023,0, 30);
-    myDFPlayer.volume(convVolume);
-    Serial.println(convVolume);
+  int currentCLKState = digitalRead(encoderCLK);
+  if (currentCLKState != lastCLKState && currentCLKState == LOW) {
+    if (digitalRead(encoderDT) == HIGH) {
+      volumeLevel++;
+    }
+    else {
+      volumeLevel--;
+    }
+  volumeLevel = constrain(volumeLevel, 0, 30);
+  myDFPlayer.volume(volumeLevel);
+    delay(10);
   }
+  lastCLKState = currentCLKState;
+
   if (myDFPlayer.available()) {
     printDetail(myDFPlayer.readType(), myDFPlayer.read()); //Print the detail message from DFPlayer to handle different errors and states.
   }

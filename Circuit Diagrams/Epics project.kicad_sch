@@ -2913,44 +2913,44 @@
 		(uuid "fa7ceded-7752-4808-a8d2-2be3e5dd05bc")
 	)
 	(no_connect
-		(at 161.29 109.22)
+		(at 158.75 109.22)
 		(uuid "0d8c7076-66e3-4f2d-b2e2-1d0501e98a26")
 	)
 	(no_connect
-		(at 161.29 90.17)
+		(at 158.75 90.17)
 		(uuid "2a485473-7a9f-40e6-951c-8c6d7e5a53f2")
 	)
 	(no_connect
-		(at 133.35 109.22)
+		(at 130.81 109.22)
 		(uuid "3c5d7530-5573-4167-85b3-5b816cb69a71")
 	)
 	(no_connect
-		(at 133.35 116.84)
+		(at 130.81 116.84)
 		(uuid "546e8267-4b8c-4764-b6d3-9d53d1b82ce4")
 	)
 	(no_connect
-		(at 161.29 105.41)
+		(at 158.75 105.41)
 		(uuid "6632f3a2-87d9-4a31-817f-55d2aa9eb514")
 	)
 	(no_connect
-		(at 161.29 93.98)
+		(at 158.75 93.98)
 		(uuid "8df32730-b426-481b-9347-78f2c1ae2a69")
 	)
 	(no_connect
-		(at 161.29 97.79)
+		(at 158.75 97.79)
 		(uuid "9971721d-c96f-4ad7-afb5-3ed5b8e34411")
 	)
 	(no_connect
-		(at 161.29 116.84)
+		(at 158.75 116.84)
 		(uuid "a0ce8301-1a43-4d28-9012-5213d4db2856")
 	)
 	(no_connect
-		(at 161.29 101.6)
+		(at 158.75 101.6)
 		(uuid "e9ad0ab8-fbd0-4018-a446-f45e05e1b653")
 	)
 	(wire
 		(pts
-			(xy 127 101.6) (xy 133.35 101.6)
+			(xy 127 101.6) (xy 130.81 101.6)
 		)
 		(stroke
 			(width 0)
@@ -3210,7 +3210,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 93.98) (xy 133.35 93.98)
+			(xy 116.84 93.98) (xy 130.81 93.98)
 		)
 		(stroke
 			(width 0)
@@ -3230,7 +3230,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 113.03) (xy 161.29 113.03)
+			(xy 157.48 113.03) (xy 158.75 113.03)
 		)
 		(stroke
 			(width 0)
@@ -3280,7 +3280,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 110.49) (xy 128.27 110.49)
+			(xy 130.81 110.49) (xy 128.27 110.49)
 		)
 		(stroke
 			(width 0)
@@ -3400,7 +3400,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 97.79) (xy 133.35 97.79)
+			(xy 87.63 97.79) (xy 130.81 97.79)
 		)
 		(stroke
 			(width 0)
@@ -3470,7 +3470,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 105.41) (xy 133.35 105.41)
+			(xy 124.46 105.41) (xy 130.81 105.41)
 		)
 		(stroke
 			(width 0)
@@ -3630,7 +3630,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 113.03) (xy 133.35 110.49)
+			(xy 130.81 113.03) (xy 130.81 110.49)
 		)
 		(stroke
 			(width 0)
@@ -3660,7 +3660,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 90.17) (xy 90.17 90.17)
+			(xy 130.81 90.17) (xy 90.17 90.17)
 		)
 		(stroke
 			(width 0)
@@ -6029,7 +6029,7 @@
 	)
 	(symbol
 		(lib_id "Custom symbols:DFPlayer_Mini")
-		(at 135.89 91.44 0)
+		(at 133.35 91.44 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6038,7 +6038,7 @@
 		(fields_autoplaced yes)
 		(uuid "c0b83ec6-d1d6-4a98-b58c-587d614907ec")
 		(property "Reference" "U2"
-			(at 147.32 82.55 0)
+			(at 144.78 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6046,7 +6046,7 @@
 			)
 		)
 		(property "Value" "DFPlayer Mini"
-			(at 147.32 85.09 0)
+			(at 144.78 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6054,7 +6054,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 135.89 91.44 0)
+			(at 133.35 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6063,7 +6063,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 135.89 91.44 0)
+			(at 133.35 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6072,7 +6072,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 135.89 91.44 0)
+			(at 133.35 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
